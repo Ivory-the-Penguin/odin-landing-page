@@ -1,2 +1,2 @@
-# odin-landing-page
-2nd Project
+# Landing Page
+2nd Project of The Odin Project
