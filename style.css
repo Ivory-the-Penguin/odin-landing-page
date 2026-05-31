@@ -16,6 +16,10 @@ body {
 
 a {
   text-decoration: none;
+}
+
+a,
+.hero .secondary {
   font-size: 18px;
   color: #e5e7eb;
 }
@@ -23,12 +27,11 @@ a {
 .header {
   background-color: #1f2937;
   display: flex;
-  padding: 1.5vh 10vw;
+  padding: 1.5vh 20vw;
 }
 
 .logo {
   font-size: 24px;
-  font-weight: 900;
   color: #f9faf8;
 }
 
@@ -38,5 +41,49 @@ a {
   list-style: none;
   display: flex;
   gap: 15px;
+}
+
+.header nav {
   margin-left: auto;
+}
+
+.hero {
+  background-color: #1f2937;
+  display: flex;
+  align-items: center;
+
+  height: 50vh;
+}
+
+.hero .left {
+  margin-right: auto;
+  margin-left: 20vw;
+
+  width: 24vw;
+}
+
+.hero img {
+  width: 600px;
+  height: 300px;
+  background-color: #e5e7eb80;
+
+  margin-left: auto;
+  margin-right: 20vw;
+}
+
+.hero .main {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+}
+
+.hero button {
+  border: none;
+  border-radius: 7px;
+  padding: 8px 30px;
+  margin: 10px 0px;
+  background-color: #3882f6;
+  color: #f9faf8;
+  font-weight: bold;
+  font-size: 14px;
 }
