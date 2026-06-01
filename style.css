@@ -53,6 +53,8 @@ a,
   align-items: center;
 
   height: 50vh;
+
+  padding: 10vh 0px;
 }
 
 .hero .left {
@@ -87,4 +89,62 @@ a,
   font-weight: bold;
   font-size: 14px;
   text-decoration: none;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 50px;
+}
+
+.info .title {
+  font-size: 36px;
+  font-weight: 900;
+  color: #1f2937;
+}
+
+.info .items {
+  display: flex;
+  gap: 60px;
+
+  padding: 50px;
+}
+
+.info .item,
+.info img {
+  width: 170px;
+}
+
+.info .subtext {
+  text-align: center;
+  color: grey;
+  margin: 5px;
+}
+
+.info img {
+  border: 4px solid #3882f6;
+  border-radius: 20px;
+  background-color: white;
+
+  height: 170px;
+}
+
+.quote-section {
+  padding: 15vh 30vw;
+  background-color: #e5e7eb;
+}
+
+.quote-section .quote {
+  font-size: 36px;
+  color: #1f2937;
+  font-style: italic;
+}
+
+.quote-section .author {
+  float: inline-end;
+  margin-right: 1vw;
+
+  font-weight: bolder;
 }
