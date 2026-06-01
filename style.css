@@ -19,7 +19,8 @@ a {
 }
 
 a,
-.hero .secondary {
+.hero .secondary,
+.call-to-action .subtext {
   font-size: 18px;
   color: #e5e7eb;
 }
@@ -79,7 +80,7 @@ a,
   font-weight: 900;
 }
 
-.hero button {
+.sign-up {
   border: none;
   border-radius: 7px;
   padding: 8px 30px;
@@ -147,4 +148,38 @@ a,
   margin-right: 1vw;
 
   font-weight: bolder;
+}
+
+.call-to-action {
+  padding: 100px 20vw;
+}
+
+.call-to-action .container {
+  padding: 40px 30px;
+  background-color: #3882f6;
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: center;
+  gap: 12vw;
+}
+
+.call-to-action .sign-up {
+  border: 2px solid #f9faf8;
+}
+
+.call-to-action .main {
+  color: #f9faf8;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.footer {
+  background-color: #1f2937;
+  padding: 40px;
+}
+
+.footer .copyright-notice {
+  color: #f9faf8;
+  text-align: center;
 }
